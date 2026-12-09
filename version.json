@@ -1,10 +1,10 @@
 {
   "testflight": {
     "version": "1.0",
-    "build": 6,
+    "build": 10,
     "notes": {
-      "zh-Hans": "优化日系、冷白、奶油、樱粉、森系五款滤镜，画面更通透。",
-      "en": "Clearer Airy, Cool White, Cream, Blush and Forest looks."
+      "zh-Hans": "• 胶片改为风格卡片：左右滑动照片换风格，再点一次选中的风格可细调明暗和浓淡，每款风格会记住你的调整\n• 光效新增「自动」、曲线、锐化和降噪；暗角移到光效\n• 长按照片看原图；可拷贝、粘贴调整，或一键全部还原\n• 人像光可以照亮宠物和物体；多人照片可以只修其中一人\n• 相机图标跟随手机方向，支持横拍、iPad 和 iPhone Duo\n• 新增快捷指令、「最近作品」小组件，以及繁中、日语、韩语\n• 新增首次使用引导和操作提示\n• 修复放大照片、打开微信原图时闪退",
+      "en": "• Film looks as cards: swipe the photo to change looks, tap the chosen one again to fine-tune tone and color; each look keeps your tweaks\n• Auto, curves, sharpen and noise reduction in Light; vignette moved there too\n• Touch and hold for the original; copy, paste or revert all edits\n• Portrait light on pets and objects; retouch one person in group shots\n• Camera follows how you hold the phone; landscape, iPad and iPhone Duo layouts\n• Shortcuts, a Recent Work widget, plus Traditional Chinese, Japanese and Korean\n• A welcome guide and quick tips for first-time use\n• Fixed crashes when zooming in and when opening WeChat original photos"
     },
     "url": "https://testflight.apple.com/join/jjWT4TMp"
   }
