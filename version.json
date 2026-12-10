@@ -1,10 +1,10 @@
 {
   "testflight": {
     "version": "1.0",
-    "build": 10,
+    "build": 11,
     "notes": {
-      "zh-Hans": "• 胶片改为风格卡片：左右滑动照片换风格，再点一次选中的风格可细调明暗和浓淡，每款风格会记住你的调整\n• 光效新增「自动」、曲线、锐化和降噪；暗角移到光效\n• 长按照片看原图；可拷贝、粘贴调整，或一键全部还原\n• 人像光可以照亮宠物和物体；多人照片可以只修其中一人\n• 相机图标跟随手机方向，支持横拍、iPad 和 iPhone Duo\n• 新增快捷指令、「最近作品」小组件，以及繁中、日语、韩语\n• 新增首次使用引导和操作提示\n• 修复放大照片、打开微信原图时闪退",
-      "en": "• Film looks as cards: swipe the photo to change looks, tap the chosen one again to fine-tune tone and color; each look keeps your tweaks\n• Auto, curves, sharpen and noise reduction in Light; vignette moved there too\n• Touch and hold for the original; copy, paste or revert all edits\n• Portrait light on pets and objects; retouch one person in group shots\n• Camera follows how you hold the phone; landscape, iPad and iPhone Duo layouts\n• Shortcuts, a Recent Work widget, plus Traditional Chinese, Japanese and Korean\n• A welcome guide and quick tips for first-time use\n• Fixed crashes when zooming in and when opening WeChat original photos"
+      "zh-Hans": "• 65 款风格合并成一份列表，分人像、清新、日常、浓郁、复古、电影、夜景、黑白、创意九类；新版风格拍人像时肤色更柔和自然\n• 新增「蒙版」：一键选中天空、人物、主体或背景，单独调整\n• 编辑精简为 6 个版块：妆容并入人像，光效和人像按组排列；新增色彩分级色轮；拨动刻度时有轻触感\n• 相册可多选照片，批量粘贴调整或批量导出；新增「修图草稿」相册\n• 夜景模式合成 RAW 画面，暗光更干净；支持 HEIF / RAW 格式，变焦档位和相机顶栏重新整理\n• 参数水印边框加入 App 图标和名称，可在设置中选择显示内容、填写签名\n• 打开照片更快；分享 JPEG 可选长边尺寸；可显示直方图\n• 修复人像模式实况照片「修改原照片」时一直卡住",
+      "en": "• All 65 looks in one list, in nine sections (Portrait, Fresh, Everyday, Rich, Retro, Cinema, Night, Mono, Creative); the newer looks render skin softer and more natural\n• New Masks: pick the sky, people, subject or background in one tap and adjust it on its own\n• Editing in six tabs: makeup now lives in Portrait, Light and Portrait tools are grouped; color grading wheels; a light tap as you drag a dial\n• Select photos in the library to paste adjustments or export them in one go; new Drafts album\n• Night mode merges RAW frames for cleaner low-light shots; HEIF / RAW capture, reworked zoom presets and camera top bar\n• Info frames now carry the app icon and name; choose what they show and add a signature in Settings\n• Photos open faster; JPEG size option when sharing; optional histogram\n• Fixed Edit Original Photo hanging on Portrait-mode Live Photos"
     },
     "url": "https://testflight.apple.com/join/jjWT4TMp"
   }
